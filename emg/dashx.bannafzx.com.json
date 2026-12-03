@@ -3,12 +3,9 @@
     "v": 1,
     "tenant": "dashx.bannafzx.com",
     "platform": "all",
-    "issued_at": 1796332746,
+    "issued_at": 1796335036,
     "public_key_id": "tenant-20261125-bannafzx-bak1",
-    "ssl_pinning": {
-      "mode": "enforce"
-    },
     "pins": {},
-    "signature_ed25519": "Wi9U2HDtgKYqcb4AfERacf/RGmMH18khdXwVPVW9PjoznX79pSUf3PGQPV0ceELeaTd53vXirwJ1ztkwkAZWCw=="
+    "signature_ed25519": "5WNX2+5lzJKvCJkt5zxOs0pZbaXC9INBhnfhYFjqQSeuUKTBzBUj1FWPmPe9xIj8u5Com1igjyOq4/yQ/CapBw=="
   }
 }

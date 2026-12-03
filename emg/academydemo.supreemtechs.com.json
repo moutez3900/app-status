@@ -3,12 +3,9 @@
     "v": 1,
     "tenant": "academydemo.supreemtechs.com",
     "platform": "all",
-    "issued_at": 1796332746,
+    "issued_at": 1796335036,
     "public_key_id": "tenant-20261203-2113",
-    "ssl_pinning": {
-      "mode": "enforce"
-    },
     "pins": {},
-    "signature_ed25519": "3bh+WNTptIkK+H1N0t5Nz+dCUHigY3SwBMF4hqCZNxlXtx16GUIPnus0limwuM8qQhf6q1DLHURosWRhcXJiBA=="
+    "signature_ed25519": "KC2IwLtxiRSU3SynkCwztvjWSNqtu5jTeHh4f0UEhn3rEdhhCahG9N1k6xhq2pOneZtErtBural+q+AJgGoeCQ=="
   }
 }

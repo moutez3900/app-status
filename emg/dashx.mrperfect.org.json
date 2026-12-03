@@ -3,12 +3,9 @@
     "v": 1,
     "tenant": "dashx.mrperfect.org",
     "platform": "all",
-    "issued_at": 1796332746,
+    "issued_at": 1796335036,
     "public_key_id": "tenant-20261125-mrperfect-bak1",
-    "ssl_pinning": {
-      "mode": "enforce"
-    },
     "pins": {},
-    "signature_ed25519": "chCXwGeH21xVBeTSWuTd+V6IQMCjORwsVbKAjnMH1RSdbewZlDQtNTwbgd99Kq+udSeehj6wkoGRKR+N9CIKBg=="
+    "signature_ed25519": "0zh1NCx41Mi+L1NURyID+ZCx6TjvQ1f+EKAg8VD4zltKSFBTEnfjDh5hT+IXfnh4V/DcAmm10zFA+Os0oLoqBg=="
   }
 }

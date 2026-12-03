@@ -3,12 +3,9 @@
     "v": 1,
     "tenant": "thepresedent.com",
     "platform": "all",
-    "issued_at": 1796332746,
+    "issued_at": 1796335036,
     "public_key_id": "tenant-20261125-thepresedent-bak1",
-    "ssl_pinning": {
-      "mode": "enforce"
-    },
     "pins": {},
-    "signature_ed25519": "+GpwaQbdOMDLdLeuFmNAZgaLMUHbo73ofYKttWN6pr8gYd+bH4KFMnWS5WNx0HEcEz/KG1DuOTphcZ4EDLS/CQ=="
+    "signature_ed25519": "x5bd7WBag/lRiTjWEyO9BqO/izSquxfpXy3mPKJB01J89uypfRwPcb1ockuQ0ybcVSExM/Apxd3Ev6bd5VXaAQ=="
   }
 }

@@ -1,0 +1,14 @@
+{
+  "data": {
+    "v": 1,
+    "tenant": "mogamath.com",
+    "platform": "all",
+    "issued_at": 1796332746,
+    "public_key_id": "tenant-20261125-mogamath-bak1",
+    "ssl_pinning": {
+      "mode": "enforce"
+    },
+    "pins": {},
+    "signature_ed25519": "QtWxfMb1Sm8VruZYQl8a8fti1w2zAaXysuGiuia4CdR5Z2y40WHSIbgaqDwv8pA2CYWSlPmaxaT16ujtQX8KDA=="
+  }
+}

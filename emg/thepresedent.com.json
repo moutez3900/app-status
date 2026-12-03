@@ -1,0 +1,14 @@
+{
+  "data": {
+    "v": 1,
+    "tenant": "thepresedent.com",
+    "platform": "all",
+    "issued_at": 1796332746,
+    "public_key_id": "tenant-20261125-thepresedent-bak1",
+    "ssl_pinning": {
+      "mode": "enforce"
+    },
+    "pins": {},
+    "signature_ed25519": "+GpwaQbdOMDLdLeuFmNAZgaLMUHbo73ofYKttWN6pr8gYd+bH4KFMnWS5WNx0HEcEz/KG1DuOTphcZ4EDLS/CQ=="
+  }
+}

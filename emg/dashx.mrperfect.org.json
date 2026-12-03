@@ -1,0 +1,14 @@
+{
+  "data": {
+    "v": 1,
+    "tenant": "dashx.mrperfect.org",
+    "platform": "all",
+    "issued_at": 1796332746,
+    "public_key_id": "tenant-20261125-mrperfect-bak1",
+    "ssl_pinning": {
+      "mode": "enforce"
+    },
+    "pins": {},
+    "signature_ed25519": "chCXwGeH21xVBeTSWuTd+V6IQMCjORwsVbKAjnMH1RSdbewZlDQtNTwbgd99Kq+udSeehj6wkoGRKR+N9CIKBg=="
+  }
+}

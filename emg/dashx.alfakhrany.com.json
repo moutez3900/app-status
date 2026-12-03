@@ -1,0 +1,14 @@
+{
+  "data": {
+    "v": 1,
+    "tenant": "dashx.alfakhrany.com",
+    "platform": "all",
+    "issued_at": 1796332746,
+    "public_key_id": "tenant-20261125-dashx-alfakhrany-bak1",
+    "ssl_pinning": {
+      "mode": "enforce"
+    },
+    "pins": {},
+    "signature_ed25519": "+0VUsqXacs4f1pL6sjMisYD9qxnS0V5BOL8uM9Pf74cbRINupeUbz33hLvqOAqKulwXPij2LpC3NYoLaVCoIAQ=="
+  }
+}

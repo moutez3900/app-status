@@ -1,0 +1,14 @@
+{
+  "data": {
+    "v": 1,
+    "tenant": "dashx.bannafzx.com",
+    "platform": "all",
+    "issued_at": 1796332746,
+    "public_key_id": "tenant-20261125-bannafzx-bak1",
+    "ssl_pinning": {
+      "mode": "enforce"
+    },
+    "pins": {},
+    "signature_ed25519": "Wi9U2HDtgKYqcb4AfERacf/RGmMH18khdXwVPVW9PjoznX79pSUf3PGQPV0ceELeaTd53vXirwJ1ztkwkAZWCw=="
+  }
+}

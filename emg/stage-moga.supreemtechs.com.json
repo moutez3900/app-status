@@ -1,0 +1,14 @@
+{
+  "data": {
+    "v": 1,
+    "tenant": "stage-moga.supreemtechs.com",
+    "platform": "all",
+    "issued_at": 1796332746,
+    "public_key_id": "tenant-20261125-stage-mogamath-bak1",
+    "ssl_pinning": {
+      "mode": "enforce"
+    },
+    "pins": {},
+    "signature_ed25519": "XBGfhOJD4NdCPJ038oetP0qyd8FFeBlEWO5YdZ2qaF/azYu3WPCBfbXPs/3nYpuFqLzbcT69W+dviSL2Yq/tDw=="
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "data": {
+    "v": 1,
+    "tenant": "dashx.eagle-academy.online",
+    "platform": "all",
+    "issued_at": 1796332746,
+    "public_key_id": "tenant-20261125-dashx-eagle-bak1",
+    "ssl_pinning": {
+      "mode": "enforce"
+    },
+    "pins": {},
+    "signature_ed25519": "MpRJP80DUQW9PgAoz93G3bM8+REuDe4yNEiuAC3fXu+qWeYP5CBlguH0WZxULIIoBTjYYK62MFGvpwzD/kYuCg=="
+  }
+}

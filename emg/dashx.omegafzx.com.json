@@ -1,0 +1,14 @@
+{
+  "data": {
+    "v": 1,
+    "tenant": "dashx.omegafzx.com",
+    "platform": "all",
+    "issued_at": 1796332746,
+    "public_key_id": "tenant-20261125-omegafzx-bak1",
+    "ssl_pinning": {
+      "mode": "enforce"
+    },
+    "pins": {},
+    "signature_ed25519": "PDVNB3o6oKeEzleGH1kbD0JYS7xS+Y5AlouHvoaJdffG9MCLwQhGoXdf7Ra/iCzcXdWE+xDOazNVZk51AdJEDQ=="
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "data": {
+    "v": 1,
+    "tenant": "certtest.bestlifeeg.com",
+    "platform": "all",
+    "issued_at": 1796336381,
+    "public_key_id": "tenant-20261203-2113",
+    "pins": {},
+    "signature_ed25519": "UFWOhbZqwnajWQcGRusfaT2AM8M6FhIR++op2P4VJGNqgMq3dbBHz79iY66NC97ibaaGa6m+wNritC1qmy+TCg=="
+  }
+}

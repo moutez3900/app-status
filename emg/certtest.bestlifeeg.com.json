@@ -3,14 +3,9 @@
     "v": 1,
     "tenant": "certtest.bestlifeeg.com",
     "platform": "all",
-    "issued_at": 1796344760,
+    "issued_at": 1796345742,
     "public_key_id": "tenant-20261203-2113",
-    "pins": {
-      "certtest.bestlifeeg.com": [
-        "sha256/Dc8pDCKKutXskSLCikMPiDAgGIz7m2H1MuoTHTl7MZw=",
-        "sha256/x9/r9Hfx7biGD5HUGBljdtdRFysVjIfCCpqQ1GbMyAI="
-      ]
-    },
-    "signature_ed25519": "lg5gCVud7rETy9mlPDHmQC6YPLw5dLfyZJpuezmn7EESbeSmqZgKXcM7Wg1D+Qf8b5Bf1f6hCwzBlQBjxgajBA=="
+    "pins": {},
+    "signature_ed25519": "hQjCfguhRPM6NCaBMUrXlFxQ8NJ5OZT6FZGAoUhTdTQCETqJLE6h7DDDOQFSWvmpwPgcsZd2+qbSwzJT+QItBg=="
   }
 }
